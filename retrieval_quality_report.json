@@ -1,0 +1,11 @@
+{
+  "source_articles": 1094,
+  "active_candidates": 1094,
+  "repealed_articles_excluded": 0,
+  "chunks_count": 1095,
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_dimension": 1024,
+  "device": "cpu",
+  "chunk_max_chars": 1200,
+  "chunk_overlap_chars": 180
+}
